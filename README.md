@@ -1,7 +1,7 @@
 # DSC212: Modularity on the Karate Club Graph
 
 DONE BY SAKTHIVIGNESH 
-ROLL NUMBER : IMS24203
+                        ROLL NUMBER : IMS24203
 
 This repository contains my solution for the DSC212: Graph Theory research assignment. In this project, I implemented a community detection algorithm, **recursive spectral modularity partitioning**, to analyze the social structure of the **Karate Club graph**.
 
